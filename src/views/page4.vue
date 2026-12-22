@@ -436,7 +436,6 @@ function connectWebSocket(vm) {
 }
 
 //生命周期函数
-import { onMounted } from "vue";
 import "../assets/style/page4.css";
 import Outcomecharts from "../components/outcome/outcome.vue";
 import Curvecharts from "../components/curve/curve.vue";
@@ -446,13 +445,6 @@ import Handoff from "../components/handoff/handoff.vue";
 import axios from "axios";
 
 export default {
-  setup() {
-    //TODO：UPDATE12.23
-    onMounted(() => {
-      console.log("load...in onMounted");
-      // connectWebSocket(this);
-    });
-  },
   data() {
     return {
       formData: {

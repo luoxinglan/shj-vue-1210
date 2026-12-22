@@ -161,8 +161,7 @@ import News from "../components/news/news.vue";
 export default {
   data() {
     return {
-      accessToken:
-        "at.902l4mqj42jn7q4h8x0nlo4q2861gvy2-7lk228hprg-0fetgmx-xzkrqe4qu",
+      accessToken: process.env.VUE_APP_EZVIZ_TOKEN || "",
       DEVICE_SERIAL_1: "BD3078337",
       DEVICE_SERIAL_2: "BD3078489",
       DEVICE_SERIAL_3: "BD9472429",
